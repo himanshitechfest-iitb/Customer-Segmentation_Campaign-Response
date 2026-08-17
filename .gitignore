@@ -1,0 +1,12 @@
+# ---------------------------------------------------------------------------
+# Virtual environments
+# ---------------------------------------------------------------------------
+# mlenv/ is this project's venv. Never commit one: it is hundreds of MB, it is
+# platform-specific (Windows binaries will not run on a reviewer's Mac), and
+# requirements.txt already records everything needed to rebuild it.
+mlenv/
+venv/
+env/
+.venv/
+ENV/
+
